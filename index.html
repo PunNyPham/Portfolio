@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <script defer src="https://unpkg.com/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <script defer src="script.js"></script>
+
+  </head>
+  <body>
+    <header class="flex" style="justify-content: space-between">
+      <div class="logo">PunNy Pham</div>
+      <div class="navicaion-bar size">
+        <ul class=" listItem flex-space-between">
+          <li><a href="">Home</a></li>
+          <li><a href="">About me</a></li>
+          <li><a href="">Skill</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+    <main>
+        <section class="Introduction flex-space-arround h-screen">
+        <div class="main-introduction">
+            <div class="title">Hi! I am Phuc</div>
+            <div class="wrapper">
+                <h2 class="title">and I'm a <span class="typing"></span></h2>
+            </div>
+        </div>
+        <canvas id="earth"></canvas>
+    </section>
+
+      <section
+  id="about"
+  class="min-h-screen flex flex-col justify-center items-center gap-10
+         "
+>
+  <!-- Title -->
+  <h1 class="text-4xl font-bold text-cyan-200 tracking-wider">
+    About Me
+  </h1>
+
+  <!-- Glass Card -->
+  <div
+    class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-10
+           bg-white/10 backdrop-blur-md rounded-2xl p-10 shadow-2xl"
+  >
+    <!-- Left -->
+    <div class="flex flex-col gap-5">
+      <p class="text-cyan-100">
+        I am a <span class="text-white font-medium">Web Developer Intern</span>
+        who is passionate about building modern and user-friendly web
+        applications. I enjoy turning ideas into clean, efficient, and
+        maintainable interfaces.
+      </p>
+
+      <p class="text-cyan-100 ">
+        With a strong logical mindset and continuous learning attitude, I focus
+        on writing readable code, improving UI/UX, and understanding how real
+        products are built in production environments.
+      </p>
+    </div>
+
+    <!-- Right -->
+    <div class="flex flex-col gap-6">
+      <div>
+        <h3 class="text-lg font-semibold text-cyan-300">
+          Current Focus
+        </h3>
+        <p class="text-cyan-100">
+          Frontend development with JavaScript, React, and modern CSS frameworks.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-cyan-300">
+          Mindset
+        </h3>
+        <p class="text-cyan-100">
+          Learning by doing, improving every day, and writing code with purpose.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-cyan-300">
+          Career Goal
+        </h3>
+        <p class="text-cyan-100">
+          To grow into a professional Frontend Developer who builds impactful
+          and scalable web products.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <section
+  id="skill"
+  class="min-h-screen flex flex-col justify-center items-center gap-8"
+>
+  <!-- Title -->
+  <h1 class="text-4xl font-bold text-cyan-200 tracking-wider">
+    My Skills
+  </h1>
+
+  <!-- Skill Bar -->
+  <div
+    class="flex items-center gap-8 px-10 py-6 rounded-full
+           bg-white/10 backdrop-blur-md shadow-2xl"
+  >
+    <!-- Skill Item -->
+    <div class="group relative">
+      <img src="./html.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">HTML5</span>
+    </div>
+
+    <div class="group relative">
+      <img src="./css.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">CSS3</span>
+    </div>
+
+    <div class="group relative">
+      <img src="./javascript.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">JavaScript</span>
+    </div>
+
+    <div class="group relative">
+      <img src="./react.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">React</span>
+    </div>
+
+    <div class="group relative">
+      <img src="./tailwind.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">Tailwind CSS</span>
+    </div>
+
+    <div class="group relative">
+      <img src="./git.png" class="h-14 w-14 transition duration-300 group-hover:scale-110" />
+      <span class="skill-tooltip">Git</span>
+    </div>
+  </div>
+
+  <!-- Description -->
+  <p class="max-w-xl text-center text-cyan-100 opacity-80">
+    I focus on building modern, responsive and scalable web applications
+    with clean UI and optimized performance.
+  </p>
+</section>
+
+
+      <section id="My_Project" class="h-screen flex justify-around items-center gap-10  ">
+        <div class="h-40 w-100 bg-stone-200 rounded-md"><img src="./img/Recland.png" alt=""></div>
+        <div class="h-40 w-100 bg-stone-200 rounded-md"><img src="./img/BDS.jfif" alt=""></div>
+      </section>
+
+      <section id="Contact" class="grid grid-cols-2 mx-10 justify-center content-center h-screen">
+        <div class="flex flex-start font-bold text-left text-5xl">Ready to elevate your code base to new heights? Experience the exceptional expertise of a skilled mentor who effortlessly propels projects to the next level. Let’s partner with your needs to maximize your code's potential. Don't miss out on this opportunity!</div>
+        <form action="" class="mr-10">
+          <input type="text" placeholder="user name here" class="w-full bg-transparent border-b border-gray-500 text-gray-300 placeholder-gray-500 focus:outline-none focus:border-white py-2 transition-colors mb-5"/>
+
+          <input 
+            type="email" 
+            placeholder="your email here" 
+            class="w-full bg-transparent border-b border-gray-500 text-gray-300 placeholder-gray-500 focus:outline-none focus:border-white py-2 transition-colors mb-5"
+          />
+
+          <textarea 
+            placeholder="resume it a few words" 
+            rows="4"
+            class="w-full bg-transparent border-b border-gray-500 text-gray-300 placeholder-gray-500 focus:outline-none focus:border-white py-2 resize-none transition-colors"
+          ></textarea>
+          <button>
+            <b>Fold me!</b>
+          </button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

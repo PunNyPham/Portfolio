@@ -1,0 +1,179 @@
+:root{
+    --white: #ffffff5b;
+
+    --blue-1: oklch(97% 0.014 254.604);
+    --blue-2: oklch(93.2% 0.032 255.585);
+    --blue-3: oklch(88.2% 0.059 254.128);
+    --blue-4: oklch(80.9% 0.105 251.813);
+    --blue-5: oklch(70.7% 0.165 254.624);
+    --blue-6: oklch(62.3% 0.214 259.815);
+    --blue-7: oklch(54.6% 0.245 262.881);
+    --blue-8: oklch(48.8% 0.243 264.376);
+    --blue-9: oklch(42.4% 0.199 265.638);
+    --blue-10: oklch(37.9% 0.146 265.522);
+    --blue-11: oklch(32% 0.12 265.522);
+    --blue-12: oklch(16.893% 0.05833 263.016);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+ 
+body {
+    margin: 0;
+    background-image: linear-gradient(var(--blue-12));
+    background-position:unset;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10rem;
+}
+
+.flex-space-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.flex-space-arround{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+
+ul {
+    
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.listItem a {
+    text-decoration: none;
+    color: rgb(243, 243, 243);
+    font-size: 24px;
+}
+
+.title{
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.main-introduction {
+    width: 50%; /* Chiếm một nửa màn hình cố định */
+    /* Quan trọng: Ngăn không cho khung này co giãn */
+    flex-shrink: 0; 
+    padding-left: 100px; /* Căn lề một chút cho đẹp */
+    box-sizing: border-box;
+}
+
+/* 2. Cố định khung chứa Canvas */
+#earth {
+    width: 50% ; /* Chiếm nửa còn lại */
+    /* Hoặc set pixel cụ thể nếu muốn: width: 600px; */
+    height: auto;
+    display: inline-flex;
+     border-radius: 1000px;
+    filter: drop-shadow(0 0 10px rgba(65, 176, 255, 0.605))
+          drop-shadow(0 0 20px rgb(0, 40, 45));
+    margin-top: 20px;
+}
+
+/* #earth {
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.537))
+          drop-shadow(0 0 20px rgb(0, 0, 0));
+    margin-top: 20px;
+} */
+
+.wrapper {
+    display: inline-flex;
+}
+
+.wrapper .title {
+    font-size: 64px; /* Điều chỉnh kích thước chữ */
+    font-weight: bold;
+    display: flex; /* Để chữ và con trỏ nằm ngang hàng */
+    align-items: center;
+}
+
+.typing {
+    color: aquamarine;
+    margin-left: 10px;
+    position: relative;
+}
+
+/* Tạo con trỏ nhấp nháy */
+.typing::after {
+    content: "";
+    position: absolute;
+    right: -5px;
+    width: 2px;
+    height: 100%;
+    background: aquamarine;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+
+/*========================== Nav item===================== */
+.skill-tooltip {
+  @apply absolute -bottom-8 left-1/2 -translate-x-1/2
+         text-sm text-white bg-black/70 px-3 py-1
+         rounded opacity-0 group-hover:opacity-100
+         transition pointer-events-none;
+}
+
+
+button {
+     margin-top: 20px;
+  position: relative;
+  font-size: 1.2em;
+  padding: 0.7em 1.4em;
+  background-color: #BF0426;
+  text-decoration: none;
+  border: none;
+  border-radius: 0.5em;
+  color: #DEDEDE;
+  box-shadow: 0.5em 0.5em 0.5em rgba(0, 0, 0, 0.3);
+}
+
+button::before {
+  position: absolute;
+  content: '';
+  height: 0;
+  width: 0;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, rgba(33,33,33,1) 0%, rgba(33,33,33,1) 50%, rgba(150,4,31,1) 50%, rgba(191,4,38,1) 60%);
+  border-radius: 0 0 0.5em 0;
+  box-shadow: 0.2em 0.2em 0.2em rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+button:hover::before {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+button:active {
+  box-shadow: 0.2em 0.2em 0.3em rgba(0, 0, 0, 0.3);
+  transform: translate(0.1em, 0.1em);
+}
